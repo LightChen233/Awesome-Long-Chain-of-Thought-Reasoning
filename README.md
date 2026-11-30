@@ -537,6 +537,7 @@ SFT consists of two core concepts: **Instruction Tuning** and **Parameter-Effici
 - **[High-Entropy Minority Tokens Drive Effective RLVR](https://shenzhi-wang.github.io/high-entropy-minority-tokens-rlvr/)**: Reinforcement learning driven by high-entropy tokens (20%)
 - **[Spurious\_Rewards](https://github.com/ruixin31/Spurious_Rewards)**: Random rewards can also enhance LLM reasoning abilities
 - **[SwS](https://github.com/MasterVito/SwS)**: Reasoning reinforcement learning driven by self-perceived weaknesses
+- **[Interleaved Reasoning](https://arxiv.org/abs/2505.19640)**: Pure-RL training (PPO, GRPO, REINFORCE++) with intermediate-answer rewards guiding LLMs to interleave thinking and answering without external tools or explicit length penalties
 
 #### 4.2.3 Development Frameworks for Reinforcement Learning
 
