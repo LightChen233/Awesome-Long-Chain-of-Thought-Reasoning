@@ -362,6 +362,7 @@
 
 <ul>
 <li><i><b>Guiding language model reasoning with planning tokens</b></i>, Wang et al., <a href="https://arxiv.org/abs/2310.05707" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.10-red" alt="arXiv Badge"></a></li>
+<li><i><b>Implicit chain of thought reasoning via knowledge distillation</b></i>, Deng et al., <a href="https://arxiv.org/abs/2311.01460" target="_blank"><img src="https://img.shields.io/badge/arXiv-2023.11-red" alt="arXiv Badge"></a></li>
 <li><i><b>MuSR: Testing the Limits of Chain-of-thought with Multistep Soft Reasoning</b></i>, Sprague et al., <a href="https://openreview.net/forum?id=jenyYQzue1" target="_blank"><img src="https://img.shields.io/badge/PDF-2024.01-blue" alt="PDF Badge"></a></li>
 <li><i><b>Quiet-star: Language models can teach themselves to think before speaking</b></i>, Zelikman et al., <a href="https://arxiv.org/abs/2403.09629" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.03-red" alt="arXiv Badge"></a></li>
 <li><i><b>From explicit cot to implicit cot: Learning to internalize cot step by step</b></i>, Deng et al., <a href="https://arxiv.org/abs/2405.14838" target="_blank"><img src="https://img.shields.io/badge/arXiv-2024.05-red" alt="arXiv Badge"></a></li>
